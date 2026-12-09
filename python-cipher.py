@@ -14,3 +14,12 @@ def caesar_decrypt(encrypted_message, key):
 
     message = encrypted_message.translate(cipher)
     return message
+
+message = "The world is not ready for what is to come"
+key = 3
+
+encrypted_message = caesar_encrypt(message, key)
+print("Encrypted message:", encrypted_message)
+
+decrypted_message = caesar_decrypt(encrypted_message, key)
+print("Decrypted message:", decrypted_message)
